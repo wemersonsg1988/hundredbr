@@ -1,0 +1,64 @@
+body {
+	background:url(../images/header.png) top center no-repeat #1c1c1c;
+	color:#999;
+	font-family: Tahoma, Verdana, Arial;
+	font-size:13px;	
+
+}
+
+#box {
+	margin:0px auto;
+	width:760px;
+	padding:0px;
+	margin-top:0px;
+	display:table;
+}
+
+#linguagem {
+	width:155px;
+	height:40px;
+	background:#120a0c;
+	margin-top:250px;
+}
+
+#rodape {
+	width:811px;
+	height:55px;
+	background:#120a0c;
+	margin-top:6px;
+}
+
+#content {
+	width:790px;
+	background:#120a0c;
+	margin-top:5px;
+	display:table;
+	padding:5px;
+}
+
+#title {
+	width:801px;
+	height:35px;
+	background:url(../images/title.png);
+	margin-top:0;
+	display:table;
+	padding:0;
+}
+
+a { text-decoration:none; color:#FFF;}
+a:hover { color:#C00;}
+
+.text_rodape { padding:10px;}
+.text_content { padding:5px;}
+.title_text { font-size:17px; font-family:Arial, Helvetica, sans-serif; margin-top:8px; color:#FFF;}
+
+#idiomas_bans {padding:5px;}
+#iframe {width:790px; height:450px; background:#120a0c; float:left; padding:0px; margin:0px; border:none;}
+
+#menu {width:800px; height:45px; line-height:45px;  margin-top:-8px; background:url(../images/menu_bg.png); clear:both;}
+#menu .hnav{list-style:none; text-align:left; display:inline; float:left; position:absolute; }
+#menu .hnav li{font-family:Arial, Helvetica, sans-serif; font-size:14px; float:left; position:relative; margin-top:-13px;}
+#menu .hnav li a{color:#FFF; text-decoration:none; padding:0 24px; float:left;}
+#menu .hnav li:hover a{color:#FFF;}
+#menu .hnav li:hover{background-color:#422323;}
+#menu .hnav li:hover{-webkit-transition:all 250ms ease 15ms; -moz-transition:all 250ms ease 15ms; -o-transition:all 250ms ease 15ms; transition:all 250ms ease 15ms; margin-top:-13px;}
